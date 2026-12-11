@@ -1,6 +1,4 @@
-package week_one;
-
-import java.util.Scanner;
+package practice_one;
 
 public class Main {
 
@@ -111,19 +109,19 @@ public class Main {
 
         // COMMON ISSUES
 
-        Scanner scanner = new Scanner(System.in);
+//        Scanner scanner = new Scanner(System.in);
 
 //        When you accept an integer or double followed by a string of texts, tapping enter produces a nextline character "/n" and is picked up as the value for the strings' next line selection
 
-        System.out.print("Enter your age: ");
-        int age = scanner.nextInt();
-        scanner.nextLine(); // This solves the problem
-
-        System.out.print("Enter your favorite color: ");
-        String color = scanner.nextLine();
-
-        System.out.println("You are " + age + " years old.");
-        System.out.println("You like the color " + color);
+//        System.out.print("Enter your age: ");
+//        int age = scanner.nextInt();
+//        scanner.nextLine(); // This solves the problem
+//
+//        System.out.print("Enter your favorite color: ");
+//        String color = scanner.nextLine();
+//
+//        System.out.println("You are " + age + " years old.");
+//        System.out.println("You like the color " + color);
 
         // Calculate the area of a rectangle
 
@@ -141,9 +139,9 @@ public class Main {
 //
 //        area = width * height;
 
-        System.out.println("The area is: " + area + "cm^2");
+//        System.out.println("The area is: " + area + "cm^2");
 
-        scanner.close();
+//        scanner.close();
     }
 
 }
