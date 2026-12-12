@@ -1,4 +1,4 @@
-package practice_one;
+package o1_fundamentals;
 
 public class Main {
 

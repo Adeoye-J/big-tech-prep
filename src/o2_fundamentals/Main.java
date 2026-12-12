@@ -1,7 +1,4 @@
-package practice_two;
-
-import java.util.Scanner;
-import java.util.Random;
+package o2_fundamentals;
 
 public class Main {
 

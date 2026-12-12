@@ -1,4 +1,4 @@
-package practice_one;
+package o1_fundamentals;
 
 import java.util.Scanner;
 
