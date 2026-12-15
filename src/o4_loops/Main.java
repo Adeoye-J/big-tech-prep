@@ -104,8 +104,13 @@ public class Main {
 
 
 
+
+
         // for loop = execute some code a certain amount of times
 
+        for(int i = 0; i < 10; i++){
+            System.out.println();
+        }
 
     }
 
