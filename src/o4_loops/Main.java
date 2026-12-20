@@ -1,5 +1,7 @@
 package o4_loops;
 
+import java.util.Scanner;
+
 public class Main {
 
     public static void main(String[] args){
@@ -108,9 +110,51 @@ public class Main {
 
         // for loop = execute some code a certain amount of times
 
-        for(int i = 0; i < 10; i++){
-            System.out.println();
+//        for(int i = 0; i < 10; i++){
+//            System.out.println(i);
+//            System.out.println("pizza");
+//        }
+//
+//        for(int i = 1; i <= 10; i+=2){
+//            System.out.println(i);
+//            System.out.println("pizza");
+//        }
+//
+//        for(int i = 10; i > 0; i--){
+//            System.out.println(i);
+//            System.out.println("pizza");
+//        }
+
+        // Example
+
+//        Scanner scanner = new Scanner(System.in);
+//
+//        System.out.println("Enter how many times you want to loop: ");
+//        int max = scanner.nextInt();
+//
+//        for(int i = 1; i <= max; i++) {
+//            System.out.println(i);
+//        }
+//
+//        scanner.close();
+
+
+        // counting down to a new year (kinda)
+
+        int start = 10;
+
+        for (int i = start; i > 0; i++){
+            System.out.println(i);
+
+//            Thread.sleep(1000); // Stalls for a second before executing the next.
+            // When using the above make sure this is set
+            // public static void main(String[] args) throws InterruptedException {}
         }
+
+        System.out.println("Happy new year!");
+
+
+
 
     }
 
