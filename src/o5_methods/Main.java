@@ -15,13 +15,19 @@ public class Main {
 //
 //        happyBirthdayWithName(name);
 
-        double result = square(3);
-        System.out.println(result);
+//        double result = square(3);
+//        System.out.println(result);
+//
+//        String fullName = getFullName("jeremiah", "bankole");
+//        System.out.println(fullName);
 
-        String fullName = getFullName("jeremiah", "bankole");
-        System.out.println(fullName);
-
-        System.out.println(ageCheck(22));
+//        int age = 23;
+//
+//        if (ageCheck(age)){
+//            System.out.println("You may sign up!");
+//        } else {
+//            System.out.println("You must be 18+ to sign up.");
+//        }
 
     }
 
