@@ -47,7 +47,11 @@ public class Main {
 
         // Exit Message
         System.out.println("***************************");
+        System.out.println();
+        System.out.println("***************************");
         System.out.println("Thank you! Have a nice day!");
+        System.out.println("***************************");
+        System.out.println();
         System.out.println("***************************");
 
         scanner.close();
@@ -88,6 +92,7 @@ public class Main {
         } else {
             return amount;
         }
-
     }
+
+
 }
