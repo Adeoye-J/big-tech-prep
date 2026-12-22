@@ -89,27 +89,79 @@ public class Main {
 //            System.out.println(food);
 //        }
 
-        Scanner scanner = new Scanner(System.in);
+//        Scanner scanner = new Scanner(System.in);
 
 //        String[] foods = new String[4]; // An empty array that has space for 4 string values
         // Instead of setting a static size for the array, let the user choose the number of foods they want to enter.
+//
+//        String[] foods;
+//        int size;
+//
+//        System.out.print("What number of food do you want? ");
+//        size = scanner.nextInt();
+//        scanner.nextLine();
+//
+//        foods = new String[size];
+//
+//        for(int i = 0; i < foods.length; i++){
+//            System.out.print("Enter a food: ");
+//            foods[i] = scanner.nextLine();
+//        }
+//
+//        for (String food: foods){
+//            System.out.println(food);
+//        }
+//
+//        scanner.close();
 
-        String[] foods;
-        int size;
 
-        System.out.print("What number of food do you want? ");
-        size = scanner.nextInt();
-        scanner.nextLine();
 
-        foods = new String[size];
+        // Exercise
+        // Search through the elements of an array and return the index of a target
 
-        for(int i = 0; i < foods.length; i++){
-            System.out.print("Enter a food: ");
-            foods[i] = scanner.nextLine();
+        // Integers Sample
+//        int[] numbers = {1, 6, 7, 4, 9, 2, 5};
+//        int target = 5;
+//        boolean isFound = false;
+//
+//        // Using a for loop to iterate the elements to see if the target exists in the numbers array
+//        for (int i = 0; i < numbers.length; i++){
+//            if (target == numbers[i]){ // If the contents of the array were strings, this won't work because strings are reference data types.
+//                System.out.println("Element found at index: " + i);
+//                isFound = true;
+//                break;
+//            }
+//        }
+//
+//        if (!isFound){
+//            System.out.println("Element not found in the array!");
+//        }
+
+
+
+        // String Sample
+        // Accept user input for target
+
+        Scanner scanner = new Scanner(System.in);
+
+        String[] fruits = {"apple", "banana", "pawpaw", "orange"};
+        boolean isFound = false;
+        String target;
+
+        System.out.print("Enter a fruit to search for: ");
+        target = scanner.nextLine();
+
+        // Using a for loop to iterate the elements to see if the target exists in the numbers array
+        for (int i = 0; i < fruits.length; i++){
+            if (fruits[i].equals(target)){ // This comparison approach checks the actual value as opposed to "==" which compares the references of the string location
+                System.out.println("Element found at index: " + i);
+                isFound = true;
+                break;
+            }
         }
 
-        for (String food: foods){
-            System.out.println(food);
+        if (!isFound){
+            System.out.println("Element not found in the array!");
         }
 
         scanner.close();
