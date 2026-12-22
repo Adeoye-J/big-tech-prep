@@ -1,6 +1,7 @@
 package o8_array;
 
 import java.util.Arrays;
+import java.util.Scanner;
 
 public class Main {
 
@@ -60,6 +61,58 @@ public class Main {
 
 
 
+        // Exercise
+        // Entering user inputs/data into an array
+
+        // Before assigning values into an array, the compiler needs to know the size of the array
+
+//        String[] foods = {"pizza", "donut", "sausage", "rice"}; // This Array has 4 elements and are already filled with values
+
+        // If you create an empty one, then you have an Array with no element
+//        String[] items = {};
+
+        // NO values can be assigned
+//        items[0] = "order";
+
+//        System.out.println(items.length);
+        // returns an Array index out of bounds exception error
+
+        // We want to be sure we set a size for the array even if it's empty before we can assign values
+//        String[] foods = new String[4]; // An empty array that has space for 4 string values
+//
+//        foods[0] = "pizza";
+//        foods[1] = "donut";
+//        foods[2] = "sausage";
+//        foods[3] = "rice";
+//
+//        for (String food: foods){
+//            System.out.println(food);
+//        }
+
+        Scanner scanner = new Scanner(System.in);
+
+//        String[] foods = new String[4]; // An empty array that has space for 4 string values
+        // Instead of setting a static size for the array, let the user choose the number of foods they want to enter.
+
+        String[] foods;
+        int size;
+
+        System.out.print("What number of food do you want? ");
+        size = scanner.nextInt();
+        scanner.nextLine();
+
+        foods = new String[size];
+
+        for(int i = 0; i < foods.length; i++){
+            System.out.print("Enter a food: ");
+            foods[i] = scanner.nextLine();
+        }
+
+        for (String food: foods){
+            System.out.println(food);
+        }
+
+        scanner.close();
 
     }
 

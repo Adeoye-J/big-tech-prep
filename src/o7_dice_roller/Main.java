@@ -5,11 +5,11 @@ import java.util.Scanner;
 
 public class Main {
 
-    static Scanner scanner = new Scanner(System.in);
-    static Random random = new Random();
 
     public static void main(String[] args){
 
+        Scanner scanner = new Scanner(System.in);
+        Random random = new Random();
         // Java Dice Roller Program
 
         // Declare Variables
@@ -31,6 +31,8 @@ public class Main {
         } else {
             System.out.println("Number of dice must be greater than 0");
         }
+
+        scanner.close();
 
         // Get number of dice from the user
         // Check if number of dice greater 0
