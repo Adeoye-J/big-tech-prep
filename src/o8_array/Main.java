@@ -137,35 +137,73 @@ public class Main {
 //            System.out.println("Element not found in the array!");
 //        }
 
-
-
         // String Sample
         // Accept user input for target
 
-        Scanner scanner = new Scanner(System.in);
+//        Scanner scanner = new Scanner(System.in);
+//
+//        String[] fruits = {"apple", "banana", "pawpaw", "orange"};
+//        boolean isFound = false;
+//        String target;
+//
+//        System.out.print("Enter a fruit to search for: ");
+//        target = scanner.nextLine();
+//
+//        // Using a for loop to iterate the elements to see if the target exists in the numbers array
+//        for (int i = 0; i < fruits.length; i++){
+//            if (fruits[i].equals(target)){ // This comparison approach checks the actual value as opposed to "==" which compares the references of the string location
+//                System.out.println("Element found at index: " + i);
+//                isFound = true;
+//                break;
+//            }
+//        }
+//
+//        if (!isFound){
+//            System.out.println("Element not found in the array!");
+//        }
+//
+//        scanner.close();
 
-        String[] fruits = {"apple", "banana", "pawpaw", "orange"};
-        boolean isFound = false;
-        String target;
 
-        System.out.print("Enter a fruit to search for: ");
-        target = scanner.nextLine();
+        // varargs = allow a method to accept a varying number of arguments
+        //           makes methods more flexible, no need for overloaded methods
+        //           java will pack the arguments into an array
+        //           ... (ellipsis)
 
-        // Using a for loop to iterate the elements to see if the target exists in the numbers array
-        for (int i = 0; i < fruits.length; i++){
-            if (fruits[i].equals(target)){ // This comparison approach checks the actual value as opposed to "==" which compares the references of the string location
-                System.out.println("Element found at index: " + i);
-                isFound = true;
-                break;
-            }
-        }
 
-        if (!isFound){
-            System.out.println("Element not found in the array!");
-        }
 
-        scanner.close();
+        System.out.println(add(1, 2, 3, 4, 5));
+        System.out.println(add(1, 2, 3, 4, 5, 6, 7, 8));
+
+        System.out.println(average(1, 2, 3, 4, 5));
+        System.out.println(average());
 
     }
+
+
+    static int add(int... numbers){ // The argument gets packed into an array
+        int sum = 0;
+
+        for(int number: numbers){
+            sum += number;
+        }
+
+        return sum;
+    }
+
+    static double average(double... numbers){
+        double sum = 0;
+
+        if(numbers.length == 0){
+            return 0;
+        }
+
+        for(double number: numbers){
+            sum += number;
+        }
+
+        return sum / numbers.length;
+    }
+
 
 }
