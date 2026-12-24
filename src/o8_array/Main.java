@@ -172,38 +172,84 @@ public class Main {
 
 
 
-        System.out.println(add(1, 2, 3, 4, 5));
-        System.out.println(add(1, 2, 3, 4, 5, 6, 7, 8));
+//        System.out.println(add(1, 2, 3, 4, 5));
+//        System.out.println(add(1, 2, 3, 4, 5, 6, 7, 8));
+//
+//        System.out.println(average(1, 2, 3, 4, 5));
+//        System.out.println(average());
 
-        System.out.println(average(1, 2, 3, 4, 5));
-        System.out.println(average());
+
+
+        // 2D Array = An array where each element is an array
+        //
+        //          Useful for storing a matrix of data
+
+
+//        String[] fruits = {"apple", "orange", "banana"};
+//        String[] vegetables = {"potato", "onion", "carrot"};
+//        String[] meats = {"chicken", "pork", "beef", "fish"};
+//
+//        String[][] groceries  = {fruits, vegetables, meats};
+
+        // same as
+
+//        String[][] groceries  = {{"apple", "orange", "banana"},
+//                                {"potato", "onion", "carrot"},
+//                                {"chicken", "pork", "beef", "fish"}};
+//
+//        groceries[1][2] = "celery"; // Modification
+//        groceries[2][1] = "eggs"; // [row][column]
+//
+//
+//        for (String[] foods : groceries){
+//            System.out.println(foods); // Will give us memory addresses
+//            for (String food: foods){
+//                System.out.print(food + " ");
+//            }
+//            System.out.println(); // A line to move the next array to a new line
+//        }
+
+
+        // Exercise
+
+//        char[][] telephone = {{'1', '2', '3'},
+//                              {'4', '5', '6'},
+//                              {'7', '8', '9'},
+//                              {'*', '0', '#'}};
+//
+//        for (char[] row: telephone){
+//            for (char number: row){
+//                System.out.print(number + " ");
+//            }
+//            System.out.println();
+//        }
 
     }
 
 
-    static int add(int... numbers){ // The argument gets packed into an array
-        int sum = 0;
+//    static int add(int... numbers){ // The argument gets packed into an array
+//        int sum = 0;
+//
+//        for(int number: numbers){
+//            sum += number;
+//        }
+//
+//        return sum;
+//    }
 
-        for(int number: numbers){
-            sum += number;
-        }
-
-        return sum;
-    }
-
-    static double average(double... numbers){
-        double sum = 0;
-
-        if(numbers.length == 0){
-            return 0;
-        }
-
-        for(double number: numbers){
-            sum += number;
-        }
-
-        return sum / numbers.length;
-    }
+//    static double average(double... numbers){
+//        double sum = 0;
+//
+//        if(numbers.length == 0){
+//            return 0;
+//        }
+//
+//        for(double number: numbers){
+//            sum += number;
+//        }
+//
+//        return sum / numbers.length;
+//    }
 
 
 }
